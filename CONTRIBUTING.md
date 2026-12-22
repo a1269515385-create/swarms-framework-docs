@@ -18,11 +18,11 @@ Thank you for your interest in contributing to our documentation! This guide wil
 2. Install the Mintlify CLI: `npm i -g mint`
 3. Create a branch for your changes
 4. Make changes
-5. Navigate to the docs directory and run `mint dev`
+5. From the repository root (where `docs.json` is located), run `mint dev`
 6. Preview your changes at `http://localhost:3000`
 7. Commit your changes and submit a pull request
 
-For more details on local development, see our [development guide](https://docs.swarms.world/community/development-setup).
+For more details on local development, see our [documentation contribution guide](https://docs.swarms.world/community/contributing-to-docs).
 
 ## Writing guidelines
 
